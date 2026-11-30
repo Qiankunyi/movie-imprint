@@ -10,12 +10,63 @@
 
 ## 界面预览
 
-以下为在线版本的移动端实截图，使用无账号、无私人记录的空白会话。
+以下截图来自我实际使用的在线版本，展示真实的作品收藏、观影场次、个人感想与片单。点击图片可查看大图。
 
-<p>
-  <img src="docs/images/home-mobile.png" alt="电影印记移动端首次打开页面" width="260" />
-  <img src="docs/images/capture-mobile.png" alt="新增观影记录与票务信息入口" width="260" />
-</p>
+### 从一次观看，到自己的作品书架
+
+观影轨迹保留每一次观看；作品书架把同一部电影的记录聚合起来；作品页结合海报、剧照与个人履历，成为可以持续补充的电影档案。
+
+<table>
+  <tr><th>观影轨迹</th><th>作品书架</th><th>作品档案</th></tr>
+  <tr>
+    <td><img src="docs/images/timeline-real.jpg" alt="真实观影时间线，含蜘蛛侠系列重看与特别放映制式" width="240" /></td>
+    <td><img src="docs/images/shelf-real.jpg" alt="真实作品书架，展示海报、类型筛选与观看次数" width="240" /></td>
+    <td><img src="docs/images/work-real.jpg" alt="魔女宅急便作品页，展示剧照、海报和个人观影履历" width="240" /></td>
+  </tr>
+</table>
+
+### 把感受留下，也保留它的来处
+
+以《魔女宅急便》的实际记录为例：记忆卡片留下具体场景与观点，自我采访帮助回想，原始感想则独立保留，随时可以重新阅读。
+
+<table>
+  <tr><th>记忆卡片</th><th>观后自我采访</th><th>原始感想</th></tr>
+  <tr>
+    <td><img src="docs/images/memories-real.jpg" alt="魔女宅急便的真实记忆卡片，含世界观、改编处理与原文依据入口" width="240" /></td>
+    <td><img src="docs/images/interview-real.jpg" alt="真实观后自我采访回答，回忆琪琪躺在草地上听广播的开场" width="240" /></td>
+    <td><img src="docs/images/original-real.jpg" alt="独立保存的原始感想，记录杜比影院与 IMAX 的观影体验差异" width="240" /></td>
+  </tr>
+</table>
+
+### 看见重看后的变化，再把记录带走
+
+同一作品的三次观看分别留下场次与感想；个人态度与推荐判断单独表达；需要时可以分享、复制或导出记录。
+
+<table>
+  <tr><th>重看履历与评价变迁</th><th>个人态度与推荐</th><th>分享与导出</th></tr>
+  <tr>
+    <td><img src="docs/images/history-real.jpg" alt="魔女宅急便三次观看的 IMAX GT、Dolby Cinema、在家观看履历与评价变迁" width="240" /></td>
+    <td><img src="docs/images/attitude-real.jpg" alt="已选择的个人态度与推荐判断，以及基于文字的情绪参考" width="240" /></td>
+    <td><img src="docs/images/export-real.jpg" alt="真实记录的导出面板，支持分享、复制 Markdown、纯文本与 JSON 备份" width="240" /></td>
+  </tr>
+</table>
+
+### 让一次观影，延伸成下一次探索
+
+重看《蜘蛛侠：英雄归来》后，我建立了“基顿的角色”片单，把尚未观看的《鸟人》《聚焦》《大创业家》先收进来。标签则提供另一条跨作品回顾的路径。
+
+<table>
+  <tr><th>候场片单</th><th>片单中的待看作品</th></tr>
+  <tr>
+    <td><img src="docs/images/collections-real.jpg" alt="实际创建的基顿、老吉与荷兰弟等演员主题候场片单" width="280" /></td>
+    <td><img src="docs/images/collection-real.jpg" alt="基顿的角色片单，含鸟人、聚焦、大创业家及已看作品状态" width="280" /></td>
+  </tr>
+  <tr><th>标签索引</th><th>标签下的作品与态度分布</th></tr>
+  <tr>
+    <td><img src="docs/images/tags-real.jpg" alt="包含创作者与个人标签的真实标签索引" width="280" /></td>
+    <td><img src="docs/images/tag-detail-real.jpg" alt="荷兰弟标签关联的四部作品与个人态度分布" width="280" /></td>
+  </tr>
+</table>
 
 ## 为什么做这个产品
 
